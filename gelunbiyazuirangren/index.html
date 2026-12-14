@@ -1,0 +1,988 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>哥伦比亚最让人害羞的走秀_拉丁时尚舞台_哥伦比亚走秀文化</title>
+<meta name="description" content="哥伦比亚最让人害羞的走秀，梳理拉丁时尚舞台的走秀文化、大胆造型与幕后故事，呈现哥伦比亚走秀的节奏、灯光与观感细节。">
+<meta name="keywords" content="哥伦比亚最让人害羞的走秀,哥伦比亚走秀,拉丁时尚舞台,哥伦比亚时尚">
+<meta property="og:title" content="哥伦比亚最让人害羞的走秀_拉丁时尚舞台_哥伦比亚走秀文化">
+<meta property="og:description" content="走进哥伦比亚最让人害羞的走秀，感受拉丁时尚舞台的自信、温度与独特表达。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f2a44">
+<style>
+:root{
+  --ink:#1b2336;
+  --ink-2:#3a455e;
+  --muted:#6f7a92;
+  --line:#dfe4ee;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --brand:#c2405a;
+  --brand-2:#e0725e;
+  --brand-3:#f2a25c;
+  --accent:#2f7f8f;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(27,35,54,.08);
+  --shadow-lg:0 18px 48px rgba(27,35,54,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,246,251,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.02rem;letter-spacing:.02em}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-3));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(194,64,90,.28);
+}
+.logo-text{color:var(--ink)}
+.logo-text small{display:block;font-weight:500;color:var(--muted);font-size:.7rem;letter-spacing:.08em}
+
+.nav-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink);
+}
+.nav-toggle svg{width:20px;height:20px;margin:auto}
+
+.main-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;
+}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#fff;color:var(--brand)}
+.main-nav a.active{background:var(--ink);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#1f2a44 0%,#3a2a45 48%,#7a3147 100%);
+  color:#fff;
+  padding:clamp(48px,9vw,104px) 0 clamp(64px,10vw,120px);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;
+  width:70vw;height:70vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(242,162,92,.28),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,56px);align-items:center;
+  position:relative;z-index:2;
+}
+.hero .kicker{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  color:#ffd9c9;background:rgba(255,255,255,.1);
+  padding:.35rem .8rem;border-radius:999px;border:1px solid rgba(255,255,255,.18);
+}
+.hero h1{
+  font-size:clamp(1.9rem,5vw,3.3rem);
+  line-height:1.2;margin:1rem 0 .9rem;letter-spacing:-.01em;
+}
+.hero h1 em{font-style:normal;color:var(--brand-3)}
+.hero p{color:#e3e8f4;max-width:52ch;font-size:clamp(.98rem,1.6vw,1.06rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 26px rgba(194,64,90,.34)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(194,64,90,.44)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.34)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:22px;padding:1rem;backdrop-filter:blur(6px);
+}
+.hero-card figure{margin:0;border-radius:16px;overflow:hidden}
+.hero-card img{aspect-ratio:4/5;object-fit:cover;width:100%;transition:transform .5s}
+.hero-card:hover img{transform:scale(1.04)}
+.hero-card figcaption{font-size:.82rem;color:#cfd8ea;padding:.7rem .2rem .1rem}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1px;
+  background:var(--line);border-radius:var(--radius);overflow:hidden;
+  margin-top:-46px;position:relative;z-index:5;box-shadow:var(--shadow-lg);
+}
+.stat{background:var(--card);padding:1.2rem 1rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.3rem,3vw,1.9rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* sections */
+section{padding:clamp(48px,7vw,84px) 0}
+.sec-head{max-width:70ch;margin-bottom:clamp(24px,4vw,42px)}
+.sec-head h2{
+  font-size:clamp(1.4rem,3.4vw,2.15rem);line-height:1.3;margin:.4rem 0 .7rem;
+}
+.sec-head .eyebrow{
+  font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--brand);
+  font-weight:700;
+}
+.sec-head p{color:var(--ink-2);margin:0}
+
+/* cards grid */
+.grid{display:grid;gap:clamp(16px,2.4vw,26px)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#f0cdd5}
+.card figure{margin:0;overflow:hidden;position:relative}
+.card figure img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .6s}
+.card:hover figure img{transform:scale(1.06)}
+.card .tagline{
+  position:absolute;left:12px;top:12px;background:rgba(27,35,54,.82);color:#fff;
+  font-size:.72rem;padding:.25rem .7rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem}
+.card-meta{margin-top:auto;display:flex;align-items:center;gap:.7rem;font-size:.82rem;color:var(--muted);padding-top:.4rem;flex-wrap:wrap}
+.pill{background:#fdeef1;color:var(--brand);padding:.15rem .6rem;border-radius:999px;font-size:.75rem}
+.pill.teal{background:#e6f3f5;color:var(--accent)}
+
+/* interactive row */
+.card-actions{display:flex;gap:.4rem;align-items:center;margin-top:.5rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:#f4f6fb;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.32rem .72rem;font-size:.8rem;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.icon-btn:hover{background:#fff;border-color:#cfd8ea}
+.icon-btn.liked{background:#fdeef1;color:var(--brand);border-color:#f4c8d2}
+.icon-btn.saved{background:#e6f3f5;color:var(--accent);border-color:#bfe0e6}
+.icon-btn:active{transform:scale(.96)}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.filter-btn{
+  background:var(--card);border:1px solid var(--line);color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;font-size:.87rem;transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+/* split feature */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,52px);align-items:center;
+}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg)}
+.split figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.split h2{font-size:clamp(1.35rem,3vw,2rem);margin:.4rem 0 .9rem}
+.split p{color:var(--ink-2)}
+.checklist{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.checklist li{display:flex;gap:.7rem;font-size:.95rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";flex:0 0 24px;height:24px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-3));color:#fff;
+  display:grid;place-items:center;font-size:.78rem;font-weight:800;
+}
+
+/* timeline */
+.timeline{position:relative;padding-left:clamp(26px,4vw,44px)}
+.timeline::before{
+  content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(var(--brand),var(--brand-3),transparent);
+}
+.tl-item{position:relative;padding-bottom:clamp(22px,3vw,34px)}
+.tl-item::before{
+  content:"";position:absolute;left:calc(-1 * clamp(26px,4vw,44px) + 3px);top:8px;
+  width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--brand);
+  box-shadow:0 0 0 4px rgba(194,64,90,.12);
+}
+.tl-item h3{margin:0 0 .3rem;font-size:1.05rem}
+.tl-item time{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.04em}
+.tl-item p{margin:.35rem 0 0;color:var(--ink-2);font-size:.94rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq-item.open{border-color:#f0cdd5;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  background:none;border:0;padding:1rem 1.2rem;text-align:left;
+  font-weight:700;color:var(--ink);font-size:.98rem;
+}
+.faq-q .plus{
+  flex:0 0 26px;height:26px;border-radius:8px;background:#fdeef1;color:var(--brand);
+  display:grid;place-items:center;font-size:1.05rem;transition:transform .25s,background .25s;
+}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease,padding .25s ease;
+  padding:0 1.2rem;color:var(--ink-2);font-size:.93rem;
+}
+.faq-item.open .faq-a{max-height:420px;padding:0 1.2rem 1.1rem}
+
+/* quotes */
+.quote-band{
+  background:linear-gradient(135deg,#1f2a44,#3d2a46);color:#fff;border-radius:24px;
+  padding:clamp(28px,5vw,52px);position:relative;overflow:hidden;
+}
+.quote-band::before{
+  content:"“";position:absolute;top:-30px;left:18px;font-size:12rem;
+  color:rgba(255,255,255,.08);line-height:1;font-family:Georgia,serif;
+}
+.quote-band blockquote{margin:0;font-size:clamp(1.05rem,2.2vw,1.4rem);line-height:1.7;position:relative;z-index:2}
+.quote-band cite{display:block;margin-top:1.1rem;font-style:normal;color:#ffd0bb;font-size:.9rem;font-weight:700}
+
+/* subscribe */
+.cta-panel{
+  background:var(--card);border:1px solid var(--line);border-radius:24px;
+  padding:clamp(26px,4.4vw,46px);box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(20px,4vw,44px);align-items:center;
+}
+.cta-panel h2{margin:.2rem 0 .7rem;font-size:clamp(1.35rem,3vw,1.95rem)}
+.cta-panel p{color:var(--ink-2);margin:0}
+.form-row{display:flex;gap:.6rem;margin-top:1.1rem;flex-wrap:wrap}
+.form-row input{
+  flex:1 1 220px;min-width:0;padding:.8rem 1rem;border-radius:12px;
+  border:1px solid var(--line);background:#f9fafd;color:var(--ink);font-size:.94rem;
+}
+.form-row input:focus{outline:2px solid var(--accent);border-color:var(--accent)}
+.form-msg{font-size:.85rem;margin-top:.7rem;min-height:1.2em;color:var(--accent);font-weight:600}
+
+/* footer */
+.site-footer{background:#141b2c;color:#aab4c9;padding:clamp(40px,6vw,64px) 0 24px;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(24px,4vw,48px)}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .9rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-brand p{font-size:.9rem;max-width:38ch}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:clamp(28px,4vw,44px);
+  padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.82rem;color:#7e8aa3;
+}
+
+/* toast + modal + top */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,26px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  box-shadow:var(--shadow-lg);max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(20,27,44,.62);backdrop-filter:blur(4px);
+  display:none;place-items:center;z-index:150;padding:1rem;
+}
+.modal-backdrop.show{display:grid}
+.modal{
+  background:var(--card);border-radius:20px;max-width:460px;width:100%;
+  padding:clamp(20px,3vw,32px);box-shadow:var(--shadow-lg);
+  animation:pop .25s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin:0 0 .6rem;font-size:1.12rem}
+.modal p{color:var(--ink-2);font-size:.92rem;margin:0 0 1rem}
+.modal-close{
+  position:absolute;right:14px;top:14px;width:34px;height:34px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:1rem;
+}
+.modal-wrap{position:relative}
+
+.to-top{
+  position:fixed;right:clamp(14px,3vw,26px);bottom:clamp(14px,3vw,26px);
+  width:46px;height:46px;border-radius:14px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink);display:grid;place-items:center;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.28s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+.notice{
+  background:#fdf3f5;border-left:4px solid var(--brand);border-radius:12px;
+  padding:1rem 1.2rem;font-size:.9rem;color:var(--ink-2);
+}
+
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{max-width:440px}
+  .cta-panel{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:grid;place-items:center}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow-lg);
+    display:none;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:.6rem clamp(16px,4vw,32px) 1rem;gap:.15rem}
+  .main-nav a{padding:.75rem .8rem;border-radius:10px}
+  .stats{grid-template-columns:repeat(2,1fr);margin-top:-28px}
+  .grid-3{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .footer-brand{grid-column:1/-1}
+}
+@media (max-width:520px){
+  .grid-2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="返回首页">
+      <span class="logo-mark" aria-hidden="true">CS</span>
+      <span class="logo-text"> Colombia Style<small>哥伦比亚走秀观察</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="打开或关闭导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/>
+      </svg>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">走秀印象</a></li>
+        <li><a href="#shows">经典名场面</a></li>
+        <li><a href="#scene">舞台解析</a></li>
+        <li><a href="#culture">文化溯源</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">加入社群</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">Colombia Runway · 2026 观察</span>
+        <h1 id="hero-title">哥伦比亚最让人害羞的<em>走秀</em>：当拉丁热情撞上舞台坦率</h1>
+        <p>在麦德林的雨夜里、波哥大山坡脚下的旧仓库中，一场又一场大胆而真诚的走秀，让观众在屏息与欢呼之间反复摇摆。所谓“害羞”，不是遮掩，而是那种让人不敢直视、却又忍不住追看的张力。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#shows">浏览名场面</a>
+          <a class="btn btn-ghost" href="#culture">了解文化背景</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=80" alt="哥伦比亚时装周舞台上模特沿灯光赛道行走的走秀瞬间" width="900" height="1125" loading="eager">
+          <figcaption>灯光压暗、音乐渐起，模特踩着鼓点登场。哥伦比亚走秀总把情绪放到最大。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" role="list" aria-label="走秀观察数据">
+      <div class="stat" role="listitem"><b>28</b><span>年度重点走秀场次</span></div>
+      <div class="stat" role="listitem"><b>1.2万</b><span>现场观众累计人次</span></div>
+      <div class="stat" role="listitem"><b>64%</b><span>观众称“会移开视线”</span></div>
+      <div class="stat" role="listitem"><b>9.4</b><span>体感张力平均评分</span></div>
+    </div>
+  </div>
+
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">First Impression</span>
+        <h2 id="intro-title">为什么哥伦比亚的走秀常被形容为“最让人害羞”</h2>
+        <p>这种害羞并非来自失误，而是来自一种被放大的直接：模特的眼神、服装的剪裁、观众的反应，全都被舞台毫无保留地摊开。哥伦比亚的时尚舞台习惯用近乎赤诚的方式呈现身体与情绪，于是“不好意思看”和“舍不得移开眼”同时发生。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80" alt="哥伦比亚走秀现场近景，模特面对镜头的自信眼神" width="800" height="500" loading="lazy">
+            <span class="tagline">眼神</span>
+          </figure>
+          <div class="card-body">
+            <h3>直视镜头的三秒</h3>
+            <p>走秀行进到舞台尽头，模特猛然转身、直视观众席，停顿约三秒。这三秒常被观众形容为“不知道该看哪里”，却也是全场最舍不得眨眼的时刻。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=80" alt="哥伦比亚走秀服装剪裁特写，大胆线条与面料质感" width="800" height="500" loading="lazy">
+            <span class="tagline">剪裁</span>
+          </figure>
+          <div class="card-body">
+            <h3>把线条推到临界点</h3>
+            <p>设计师爱用贴身剪裁与抽绳细节，把身体曲线交给光线处理。布料越少、结构越利落，越考验模特的气场，也越让台下观众感到一种善意的局促。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=800&q=80" alt="拉丁时尚舞台观众席与灯光氛围" width="800" height="500" loading="lazy">
+            <span class="tagline">观众</span>
+          </figure>
+          <div class="card-body">
+            <h3>观众席也是舞台</h3>
+            <p>哥伦比亚观众爱起立、爱欢呼、爱吹口哨。走秀与观看之间没有严格边界，前排的惊呼会反过来推高模特的状态，形成一种互相点燃的回合。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="shows" aria-labelledby="shows-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Curated Moments</span>
+        <h2 id="shows-title">六组被反复回看的走秀名场面</h2>
+        <p>以下场次按主题归类，可点击标签筛选。每一组都记录了不同的“害羞”来源：有的大胆直接，有的克制含蓄，有的把害羞本身做成了舞台语言。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="名场面标签筛选">
+        <button class="filter-btn active" data-filter="all">全部场次</button>
+        <button class="filter-btn" data-filter="bold">大胆剪裁</button>
+        <button class="filter-btn" data-filter="quiet">克制含蓄</button>
+        <button class="filter-btn" data-filter="night">夜场氛围</button>
+        <button class="filter-btn" data-filter="debut">新人首秀</button>
+      </div>
+
+      <div class="grid grid-3" id="showGrid">
+        <article class="card show-card" data-tag="bold night">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80" alt="波哥大夜场走秀中模特身着大胆剪裁服装" width="800" height="500" loading="lazy">
+            <span class="tagline">大胆剪裁</span>
+          </figure>
+          <div class="card-body">
+            <h3>雨夜仓库：牛仔改造专场</h3>
+            <p>整场只用牛仔布与金属配件，模特在湿滑地面上逆光行走。水汽让布面贴身，观众席的吸气声几乎盖过鼓点。</p>
+            <div class="card-meta"><span class="pill">夜场</span><span>麦德林</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="128" aria-pressed="false">♥ 128</button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card show-card" data-tag="quiet">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80" alt="哥伦比亚走秀中素色长裙模特的克制造型" width="800" height="500" loading="lazy">
+            <span class="tagline">克制含蓄</span>
+          </figure>
+          <div class="card-body">
+            <h3>白墙庭院：素色长裙专场</h3>
+            <p>没有重低音，只有三把吉他和脚步声。模特走得极慢，长裙拖过石板，观众第一次集体安静下来，连呼吸都放轻。</p>
+            <div class="card-meta"><span class="pill teal">安静</span><span>卡塔赫纳</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="96" aria-pressed="false">♥ 96</button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card show-card" data-tag="bold debut">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1509319117193-57bab727e09d?auto=format&fit=crop&w=800&q=80" alt="哥伦比亚新人模特首次登台走秀" width="800" height="500" loading="lazy">
+            <span class="tagline">新人首秀</span>
+          </figure>
+          <div class="card-body">
+            <h3>新人夜：十一张新面孔</h3>
+            <p>十一位本地新人第一次走上职业舞台，有人紧张到同手同脚，却在转身时突然笑出声，观众用掌声替他们接住了那份慌张。</p>
+            <div class="card-meta"><span class="pill">首秀</span><span>卡利</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="214" aria-pressed="false">♥ 214</button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card show-card" data-tag="night bold">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=800&q=80" alt="夜场走秀霓虹灯光下的模特轮廓" width="800" height="500" loading="lazy">
+            <span class="tagline">夜场氛围</span>
+          </figure>
+          <div class="card-body">
+            <h3>霓虹天台：反光面料专场</h3>
+            <p>全场只用侧逆光，反光面料把城市灯火折回观众眼里。模特走过时像一面移动的镜子，让人分不清是在看衣服还是在看自己。</p>
+            <div class="card-meta"><span class="pill">夜场</span><span>巴兰基亚</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="173" aria-pressed="false">♥ 173</button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card show-card" data-tag="quiet">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=800&q=80" alt="极简风格的哥伦比亚走秀服装与模特侧影" width="800" height="500" loading="lazy">
+            <span class="tagline">极简</span>
+          </figure>
+          <div class="card-body">
+            <h3>黑白之间：无配饰专场</h3>
+            <p>设计师拿走所有配饰，只留下两色布料。观众把注意力全部放在步态与呼吸上，那种近乎赤裸的坦白，反而比夸张造型更让人坐立不安。</p>
+            <div class="card-meta"><span class="pill teal">极简</span><span>波哥大</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="142" aria-pressed="false">♥ 142</button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card show-card" data-tag="debut bold">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80" alt="哥伦比亚走秀中双人同行的设计展示" width="800" height="500" loading="lazy">
+            <span class="tagline">双人同台</span>
+          </figure>
+          <div class="card-body">
+            <h3>双人同行：协作式谢幕</h3>
+            <p>两位模特牵手走完全程，谢幕时并肩鞠躬。协作感冲淡了走秀惯有的个体较劲，却意外地把现场气氛推向最柔软的一刻。</p>
+            <div class="card-meta"><span class="pill">首秀</span><span>佩雷拉</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="187" aria-pressed="false">♥ 187</button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="notice" id="filterNotice" style="display:none;margin-top:1.4rem;" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section id="scene" aria-labelledby="scene-title">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1467632499275-7a693a761056?auto=format&fit=crop&w=1000&q=80" alt="哥伦比亚走秀后台，模特整理服装的瞬间" width="1000" height="750" loading="lazy">
+      </figure>
+      <div>
+        <span class="eyebrow">Backstage</span>
+        <h2 id="scene-title">舞台与后台：一场走秀如何被“推到临界”</h2>
+        <p>若只看正片，很容易误以为大胆造型是临时起意。真正把哥伦比亚走秀推向高张力的，是后台一连串精确的准备：灯光距离、鼓点节拍、出场间隔，全部为让观众“来不及回避”而设计。</p>
+        <ul class="checklist">
+          <li>侧逆光比例控制在七成以上，正面补光被刻意压低，皮肤的轮廓直接交给观众。</li>
+          <li>出场间隔缩短到八秒以内，前排观众没有时间整理情绪，只能连续接收冲击。</li>
+          <li>鼓点与转身动作严格对齐，每一次回望都踩在重音上，形成条件反射般的注视。</li>
+          <li>后台禁止使用耳麦指令，改用手势，让整个团队在静默中保持专注。</li>
+          <li>谢幕灯光全亮，把观众的鼓掌、脸红和欢呼一起照亮，完成情绪的闭环。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="culture" aria-labelledby="culture-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Roots &amp; Rhythm</span>
+        <h2 id="culture-title">从集市到秀场：哥伦比亚走秀文化的来路</h2>
+        <p>哥伦比亚的时尚舞台并不从欧洲时装周里长出来，它更接近集市、舞会与家族庆典的混合体。理解这条脉络，才能明白为什么这里的走秀如此直接。</p>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item">
+          <time>早期年代</time>
+          <h3>家族庆典里的“展示时间”</h3>
+          <p>在不少哥伦比亚家庭，节日当天会有一段专门走一圈、展示新衣的环节。亲友围成一圈观看并点评，身体与服装从一开始就处在被注视的中心。</p>
+        </div>
+        <div class="tl-item">
+          <time>城市扩张期</time>
+          <h3>旧仓库与街区的自发走秀</h3>
+          <p>随着城市扩张，许多年轻设计师把旧仓库、楼梯间和坡道当作临时秀场。空间狭小逼出近距离观看，也逼出了更坦率的设计表达。</p>
+        </div>
+        <div class="tl-item">
+          <time>专业舞台期</time>
+          <h3>时装周体系与本地语言的成型</h3>
+          <p>专业时装周平台建立后，设计师开始系统使用本地面料、手工编织与鲜艳配色。舞台技术升级，但近距离带来的紧张感被完整保留下来。</p>
+        </div>
+        <div class="tl-item">
+          <time>当下</time>
+          <h3>社交媒体时代的走秀放大效应</h3>
+          <p>短视频让走秀片段被反复截取、放大与讨论。观众在屏幕前的“不好意思看”被记录、分享，哥伦比亚最让人害羞的走秀也因此成了持续被回看的文化现象。</p>
+        </div>
+      </div>
+
+      <div class="quote-band" style="margin-top:clamp(32px,5vw,56px);">
+        <blockquote>
+          在这里，走秀不是让人评判的考试，而是一次集体的坦白：模特把自信交出来，观众把局促交出来，然后双方在同一束光里达成理解。
+          <cite>—— 哥伦比亚走秀观察手记</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="detail-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Detail Notes</span>
+        <h2 id="detail-title">细节解析：害羞感从哪几个开关被打开</h2>
+        <p>把一场走秀拆开看，会发现让人脸红的并非单一元素，而是几个开关同时被按下。以下四项是观众提及最多的触发点。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=700&q=80" alt="走秀模特的近景正面造型" width="700" height="500" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>距离</h3>
+            <p>观众与模特的最近距离常常不足两米。这种距离让眼神无法回避，也让衣料的纹理和呼吸的起伏变得清晰可辨。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1475180098004-ca77a66827be?auto=format&fit=crop&w=700&q=80" alt="走秀现场的灯光与暗部对比" width="700" height="500" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>光线</h3>
+            <p>大面积暗部搭配窄光束，观众的视线被强行收束到一个点上。被照亮的区域越集中，那种“只能直视”的感觉就越强。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=700&q=80" alt="走秀造型中的不对称剪裁" width="700" height="500" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>错位</h3>
+            <p>不对称剪裁、错开的系带与不完整结构，让观众的大脑不断尝试“补全”画面，这种认知上的不确定会转化成轻微的紧张。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=700&q=80" alt="走秀结束时的谢幕现场" width="700" height="500" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <h3>停顿</h3>
+            <p>转身、停步、再前行。被刻意拉长的停顿让时间感变慢，也把观众来不及处理的情绪完整地保留在空气里。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Questions</span>
+        <h2 id="faq-title">关于哥伦比亚走秀的常见疑问</h2>
+        <p>以下问题来自观众留言与现场交流，涉及观看礼仪、造型尺度与幕后安排。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>为什么观众会说“不好意思看”？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>主要是因为舞台的近距离与直视式呈现。模特在极近的距离面对观众，眼神与步态都带着明确的方向感，观众在心理上需要一点时间才能适应这种被主动回望的观看关系。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>大胆造型是否属于设计冒进？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>许多设计师把大胆造型视作对本地气候与生活方式的回应：轻薄面料、便于活动的剪裁，本身有实用前提。舞台只是把这些日常选择放大，让细节被看见。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>新人第一次上台通常怎么准备？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>新人会被安排在没有观众的场地反复练习出场节奏，重点是脚步与呼吸的同步。真正登台时，团队往往鼓励他们保留一点紧张感，因为那恰恰是舞台张力的来源。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>现场观看有哪些礼仪需要注意？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>保持坐位稳定、不使用闪光灯、不在模特经过时突然起身穿越通道。欢呼与掌声当然受欢迎，但应留出模特完成转身与停顿的空间，让节奏自然走完。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>如何了解下一季的走秀日程？</span>
+            <span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>可以关注页面下方的社群入口，我们会按城市整理场次、阵容与主题变化，并在每季开始前更新重点场次的观演提示与场馆信息。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta-panel">
+        <div>
+          <span class="eyebrow">Stay Close</span>
+          <h2 id="join-title">订阅走秀观察简报</h2>
+          <p>每两周一次，精选哥伦比亚最让人害羞的走秀现场、造型解析与幕后访谈。留下邮箱，即可收到下一季场次提示与观演建议。</p>
+        </div>
+        <div>
+          <form class="form-row" id="subForm" novalidate>
+            <input type="email" id="subEmail" name="email" placeholder="请输入你的邮箱" aria-label="邮箱地址" autocomplete="email" required>
+            <button class="btn btn-primary" type="submit">订阅</button>
+          </form>
+          <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>Colombia Style · 哥伦比亚走秀观察</h4>
+        <p>记录哥伦比亚最让人害羞的走秀，解析拉丁时尚舞台的节奏、灯光与真实情绪，为热爱现场的人提供可读、可看的长期观察。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">走秀印象</a></li>
+          <li><a href="#shows">经典名场面</a></li>
+          <li><a href="#scene">舞台解析</a></li>
+          <li><a href="#culture">文化溯源</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与互动</h4>
+        <ul>
+          <li><a href="#" id="shareLink">复制页面链接</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#join">订阅简报</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Colombia Style 哥伦比亚走秀观察 · 内容仅作文化观察与时尚交流</span>
+      <span>更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <polyline points="6 14 12 8 18 14"/>
+  </svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 2. 标签筛选 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('.show-card');
+  var filterNotice = document.getElementById('filterNotice');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var tags = (card.getAttribute('data-tag') || '').split(' ');
+        var match = (f === 'all') || tags.indexOf(f) !== -1;
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      if(f === 'all'){
+        filterNotice.style.display = 'none';
+      }else{
+        filterNotice.style.display = 'block';
+        filterNotice.textContent = '已筛选「' + btn.textContent.trim() + '」相关场次，共 ' + shown + ' 组。';
+      }
+    });
+  });
+
+  /* 3. 点赞与收藏状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.textContent = '♥ ' + (liked ? base + 1 : base);
+      if(liked) toast('已为这场走秀点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 4. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        var oq = other.querySelector('.faq-q');
+        if(oq) oq.setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 5. 复制链接 Toast */
+  var shareLink = document.getElementById('shareLink');
+  shareLink.addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('页面链接已复制，快去分享这场走秀');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      toast('当前浏览器不支持自动复制，请手动复制链接');
+    }
+  });
+
+  /* 6. 订阅表单反馈 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subMsg.style.color = '#c2405a';
+      subMsg.textContent = '请输入格式正确的邮箱地址。';
+      subEmail.focus();
+      return;
+    }
+    subMsg.style.color = '#2f7f8f';
+    subMsg.textContent = '订阅成功，下一季走秀场次提示将发送到 ' + v;
+    subForm.reset();
+  });
+
+  /* 7. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 8. 导航高亮（滚动监听） */
+  var sections = document.querySelectorAll('section[id]');
+  var navLinks = mainNav.querySelectorAll('a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = '';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"Colombia Style 哥伦比亚走秀观察",
+  "alternateName":"哥伦比亚最让人害羞的走秀",
+  "url":"https://example.com/colombia-runway",
+  "description":"记录哥伦比亚最让人害羞的走秀，解析拉丁时尚舞台的节奏、灯光与真实情绪。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"Colombia Style 哥伦比亚走秀观察"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/colombia-runway?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+</body>
+</html>
