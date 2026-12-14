@@ -1,0 +1,799 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九号影视网_高清影视在线观看_热门剧集电影资源</title>
+<meta name="description" content="九号影视网是专注高清影视在线观看的资源平台，提供热门剧集、院线电影、纪录片与短剧推荐，播放流畅、分类清晰，随时随地畅享好剧时光。">
+<meta name="keywords" content="九号影视网,高清影视,在线观看,热门剧集,电影资源">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#1b4fd8;
+  --primary-dark:#12399f;
+  --primary-soft:#e6edfd;
+  --accent:#e8467c;
+  --ink:#1a1f2e;
+  --ink-2:#3d4559;
+  --muted:#6b7386;
+  --line:#dde2ec;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,79,216,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.container{width:min(1180px,92%);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- 顶部导航 ---------- */
+header.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1.2rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.3rem;letter-spacing:.5px;color:var(--primary);
+  display:flex;align-items:center;gap:.45rem;white-space:nowrap;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  display:inline-block;
+}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:.35rem;list-style:none}
+nav.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-2);transition:.25s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible,nav.main-nav a.active{
+  background:var(--primary-soft);color:var(--primary-dark);
+}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.search-box{
+  display:flex;align-items:center;background:#eef1f8;border-radius:999px;
+  padding:.3rem .3rem .3rem .9rem;border:1px solid transparent;transition:.25s;
+}
+.search-box:focus-within{border-color:var(--primary);background:#fff;box-shadow:0 0 0 3px rgba(27,79,216,.12)}
+.search-box input{
+  border:0;background:transparent;outline:none;font-size:.9rem;width:130px;color:var(--ink);
+}
+.search-box button{
+  border:0;cursor:pointer;background:var(--primary);color:#fff;
+  border-radius:999px;padding:.35rem .8rem;font-size:.85rem;transition:.25s;
+}
+.search-box button:hover{background:var(--primary-dark)}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:42px;height:42px;cursor:pointer;font-size:1.2rem;color:var(--ink);
+}
+.btn{
+  display:inline-block;padding:.65rem 1.4rem;border-radius:999px;
+  font-weight:600;font-size:.94rem;border:1px solid transparent;cursor:pointer;transition:.25s;
+}
+.btn-primary{background:var(--primary);color:#fff}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{background:#fff;color:var(--primary);border-color:var(--primary)}
+.btn-ghost:hover{background:var(--primary-soft)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#12245e 0%,#1b4fd8 55%,#4b2cc0 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 85% 15%,rgba(232,70,124,.45),transparent 55%),
+             radial-gradient(circle at 10% 90%,rgba(120,200,255,.30),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:4.2rem 0 4.6rem}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.3;font-weight:800;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffd76e}
+.hero p.lead{margin-top:1rem;color:#dbe4ff;font-size:clamp(.95rem,1.4vw,1.08rem);max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.4rem}
+.hero-tags span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);
+  border-radius:999px;padding:.28rem .85rem;font-size:.82rem;color:#eef2ff;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.hero-cta .btn-primary{background:#fff;color:var(--primary-dark)}
+.hero-cta .btn-primary:hover{background:#e9eefe}
+.hero-cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.hero-cta .btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:22px;box-shadow:0 24px 50px rgba(0,0,0,.35);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-figure .badge{
+  position:absolute;left:-14px;bottom:-14px;background:#fff;color:var(--ink);
+  border-radius:14px;padding:.6rem 1rem;box-shadow:var(--shadow);font-size:.85rem;
+}
+.hero-figure .badge b{color:var(--primary);font-size:1.05rem}
+
+/* ---------- 通用 section ---------- */
+section{padding:3.6rem 0}
+.section-head{max-width:44em;margin-bottom:2rem}
+.kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.16em;
+  color:var(--primary);background:var(--primary-soft);padding:.25rem .8rem;border-radius:999px;
+}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:.7rem 0 .5rem;font-weight:800}
+.section-head p{color:var(--muted);font-size:.97rem}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  overflow:hidden;transition:.28s;border:1px solid #edf0f8;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 38px rgba(27,79,216,.16)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.15rem 1.25rem 1.35rem}
+.card-body h3{font-size:1.05rem;margin-bottom:.4rem}
+.card-body p{font-size:.9rem;color:var(--muted)}
+.meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.78rem;color:var(--muted);margin-top:.7rem}
+.meta span{background:#f0f3fa;border-radius:999px;padding:.15rem .6rem}
+
+/* ---------- 筛选 ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;cursor:pointer;color:var(--ink-2);transition:.22s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:600}
+.empty-tip{
+  display:none;text-align:center;color:var(--muted);padding:2.5rem 0;font-size:.95rem;
+}
+
+/* ---------- 榜单 ---------- */
+.rank-list{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem 1.6rem;list-style:none}
+.rank-list li{
+  display:flex;align-items:center;gap:.9rem;background:#fff;border-radius:12px;
+  padding:.75rem 1rem;border:1px solid #edf0f8;transition:.22s;
+}
+.rank-list li:hover{border-color:var(--primary);transform:translateX(4px)}
+.rank-no{
+  font-weight:800;font-size:1rem;color:var(--primary);width:2rem;flex:none;text-align:center;
+}
+.rank-list li:nth-child(n+4) .rank-no{color:var(--muted)}
+.rank-info b{display:block;font-size:.95rem}
+.rank-info small{color:var(--muted);font-size:.8rem}
+
+/* ---------- 数据条 ---------- */
+.stats{
+  background:linear-gradient(120deg,#12245e,#1b4fd8);border-radius:20px;color:#fff;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:2.2rem 1.6rem;text-align:center;
+}
+.stats div b{display:block;font-size:clamp(1.4rem,3vw,2rem);font-weight:800;color:#ffd76e}
+.stats div span{font-size:.88rem;color:#dbe4ff}
+
+/* ---------- 详情 / 长文 ---------- */
+.article-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:2rem;align-items:start}
+.article-body{background:#fff;border-radius:var(--radius);padding:1.8rem;box-shadow:var(--shadow);border:1px solid #edf0f8}
+.article-body h3{font-size:1.1rem;margin:1.2rem 0 .5rem;color:var(--primary-dark)}
+.article-body h3:first-child{margin-top:0}
+.article-body p{color:var(--ink-2);font-size:.95rem;margin-bottom:.8rem}
+.aside-card{background:#fff;border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);border:1px solid #edf0f8}
+.aside-card h3{font-size:1rem;margin-bottom:.8rem}
+.aside-card ul{list-style:none;display:grid;gap:.6rem}
+.aside-card ul li{font-size:.9rem;color:var(--ink-2);display:flex;gap:.5rem}
+.aside-card ul li::before{content:"▸";color:var(--accent)}
+.actions-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.act{
+  display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.5rem 1.1rem;font-size:.88rem;
+  cursor:pointer;color:var(--ink-2);transition:.22s;
+}
+.act:hover{border-color:var(--primary);color:var(--primary)}
+.act.liked{background:var(--primary);border-color:var(--primary);color:#fff}
+.act.saved{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* ---------- FAQ ---------- */
+.faq-item{background:#fff;border-radius:12px;border:1px solid #edf0f8;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;
+  padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink);
+}
+.faq-q:hover{color:var(--primary)}
+.faq-q span.i{transition:.3s;color:var(--primary);font-weight:800}
+.faq-item.open .faq-q span.i{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;color:var(--muted);font-size:.92rem}
+.faq-a p{padding:0 1.2rem 1.1rem}
+
+/* ---------- CTA / 订阅 ---------- */
+.cta-band{
+  background:linear-gradient(120deg,#1b4fd8,#4b2cc0);border-radius:22px;color:#fff;
+  padding:2.6rem clamp(1.2rem,4vw,3rem);display:grid;grid-template-columns:1.4fr 1fr;
+  gap:1.6rem;align-items:center;
+}
+.cta-band h2{font-size:clamp(1.3rem,2.5vw,1.8rem);margin-bottom:.6rem}
+.cta-band p{color:#dbe4ff;font-size:.95rem}
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1 1 170px;min-width:0;border:0;border-radius:999px;padding:.75rem 1.1rem;
+  font-size:.92rem;outline:none;color:var(--ink);
+}
+.subscribe button{flex:none}
+
+/* ---------- 页脚 ---------- */
+footer.site-footer{background:#0f1730;color:#aab4cc;padding:3rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:.9rem}
+footer ul{list-style:none;display:grid;gap:.5rem;font-size:.88rem}
+footer a:hover{color:#fff}
+.foot-brand p{font-size:.88rem;margin-top:.7rem;max-width:24em;line-height:1.8}
+.copyright{
+  border-top:1px solid #223055;margin-top:2.2rem;padding-top:1.2rem;
+  font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* ---------- 回到顶部 & Toast ---------- */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(10px);transition:.3s;z-index:90;
+}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0)}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0f1730;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:120;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3rem 0 3.4rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .article-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .cta-band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block;order:3}
+  .nav-actions{order:2;margin-left:auto}
+  .search-box{display:none}
+  nav.main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);padding:.6rem 0;
+    display:none;box-shadow:0 14px 24px rgba(20,30,60,.08);
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;padding:0 6%}
+  nav.main-nav a{padding:.7rem .8rem;border-radius:10px}
+  .hero-inner{padding:2.4rem 0 2.8rem}
+  .hero-figure .badge{left:8px;bottom:-10px}
+  .grid-3,.grid-2,.rank-list{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .stats{grid-template-columns:repeat(2,1fr);padding:1.6rem 1rem}
+  .foot-grid{grid-template-columns:1fr;gap:1.6rem}
+  .article-body{padding:1.3rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="九号影视网 首页"><span class="dot"></span>九号影视网</a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#hot">热播推荐</a></li>
+        <li><a href="#rank">影视榜单</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-box">
+        <label for="siteSearch" class="sr-only">搜索影视内容</label>
+        <input id="siteSearch" type="search" placeholder="搜索剧名 / 电影…" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <a href="#subscribe" class="btn btn-primary" style="display:none" aria-hidden="true">订阅</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="heroTitle">九号影视网 · 把好剧留在<em>第九号片场</em></h1>
+        <p class="lead">九号影视网聚合热门剧集、院线电影、纪录片与精品短剧，以清晰分类与流畅播放体验，帮你快速找到今晚值得打开的那一部。</p>
+        <div class="hero-tags">
+          <span>高清影视在线观看</span>
+          <span>热门剧集速览</span>
+          <span>电影资源精选</span>
+          <span>每日更新推荐</span>
+        </div>
+        <div class="hero-cta">
+          <a href="#hot" class="btn btn-primary">查看今日热播</a>
+          <a href="#rank" class="btn btn-ghost">浏览影视榜单</a>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70"
+             alt="九号影视网首页展示的影院银幕观影场景" width="900" height="675" loading="eager">
+        <div class="badge">今日上新 <b>28</b> 部</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热播推荐 -->
+  <section id="hot" aria-labelledby="hotTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">今日热播</span>
+        <h2 id="hotTitle">九号影视网本周热播推荐</h2>
+        <p>按题材类型快速筛选，找到与你当下心情契合的影视内容。点击标签即可在前端即时过滤，无需跳转页面。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="按题材筛选影视">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="剧集" role="tab" aria-selected="false">剧集</button>
+        <button class="chip" data-filter="电影" role="tab" aria-selected="false">电影</button>
+        <button class="chip" data-filter="纪录片" role="tab" aria-selected="false">纪录片</button>
+        <button class="chip" data-filter="短剧" role="tab" aria-selected="false">短剧</button>
+      </div>
+
+      <div class="grid-3" id="hotGrid">
+        <article class="card" data-type="剧集">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="九号影视网热播剧集《长夜微光》剧照氛围" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>长夜微光</h3>
+            <p>都市悬疑剧集，围绕一桩十年旧案展开，节奏紧凑，人物关系层层递进，适合一口气连看。</p>
+            <div class="meta"><span>剧集</span><span>12 集</span><span>悬疑</span></div>
+          </div>
+        </article>
+        <article class="card" data-type="电影">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="九号影视网电影栏目《雾港来信》电影画面" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>雾港来信</h3>
+            <p>以海边小城为背景的文艺电影，讲述两代人的和解与告别，画面干净，配乐温柔克制。</p>
+            <div class="meta"><span>电影</span><span>118 分钟</span><span>剧情</span></div>
+          </div>
+        </article>
+        <article class="card" data-type="纪录片">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="九号影视网纪录片《山海之间》自然风光画面" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>山海之间</h3>
+            <p>自然人文纪录片，记录四季轮转下的海岸线生活，用镜头留住食物、潮汐与人的日常。</p>
+            <div class="meta"><span>纪录片</span><span>6 集</span><span>自然</span></div>
+          </div>
+        </article>
+        <article class="card" data-type="短剧">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="九号影视网短剧频道《第九号片场》拍摄现场" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>第九号片场</h3>
+            <p>轻喜剧短剧，围绕一支临时剧组展开，每集十分钟，笑点密集，通勤路上刚刚好。</p>
+            <div class="meta"><span>短剧</span><span>24 集</span><span>喜剧</span></div>
+          </div>
+        </article>
+        <article class="card" data-type="剧集">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=70" alt="九号影视网剧集《春风剧场》舞台灯光剧照" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>春风剧场</h3>
+            <p>青春群像剧，一群年轻人在小剧场里排练与生活，讨论理想、友情与坚持的意义。</p>
+            <div class="meta"><span>剧集</span><span>20 集</span><span>青春</span></div>
+          </div>
+        </article>
+        <article class="card" data-type="电影">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="九号影视网电影《追光者计划》动作电影场景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>追光者计划</h3>
+            <p>动作类型片，主线清晰、场面扎实，适合周末在大屏上与家人一同观看。</p>
+            <div class="meta"><span>电影</span><span>126 分钟</span><span>动作</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">该题材下暂无推荐内容，试试切换到「全部」。</p>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section aria-label="平台数据概览">
+    <div class="container">
+      <div class="stats">
+        <div><b>2.6 万+</b><span>影视条目收录</span></div>
+        <div><b>3800+</b><span>高清剧集整理</span></div>
+        <div><b>每日</b><span>内容更新推荐</span></div>
+        <div><b>720P 起</b><span>清晰度选择</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 榜单 -->
+  <section id="rank" aria-labelledby="rankTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">影视榜单</span>
+        <h2 id="rankTitle">九号影视网本周人气榜单</h2>
+        <p>榜单依据站内收藏、播放完成度与评论热度综合整理，每周一更新，帮助你快速锁定近期值得一看的作品。</p>
+      </div>
+      <ol class="rank-list">
+        <li><span class="rank-no">01</span><div class="rank-info"><b>长夜微光</b><small>都市悬疑 · 更新至第 8 集</small></div></li>
+        <li><span class="rank-no">02</span><div class="rank-info"><b>雾港来信</b><small>剧情电影 · 本周播放上涨 42%</small></div></li>
+        <li><span class="rank-no">03</span><div class="rank-info"><b>山海之间</b><small>自然纪录片 · 口碑稳定</small></div></li>
+        <li><span class="rank-no">04</span><div class="rank-info"><b>第九号片场</b><small>轻喜剧短剧 · 新剧上榜</small></div></li>
+        <li><span class="rank-no">05</span><div class="rank-info"><b>春风剧场</b><small>青春群像 · 评论区讨论热烈</small></div></li>
+        <li><span class="rank-no">06</span><div class="rank-info"><b>追光者计划</b><small>动作电影 · 周末观看首选</small></div></li>
+        <li><span class="rank-no">07</span><div class="rank-info"><b>雨落旧城</b><small>年代剧 · 情感线索细腻</small></div></li>
+        <li><span class="rank-no">08</span><div class="rank-info"><b>无声频率</b><small>科幻短片合集 · 创意突出</small></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 观影指南 / 长文 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">观影指南</span>
+        <h2 id="guideTitle">在九号影视网，如何高效挑到想看的片子</h2>
+        <p>从类型偏好、单集时长到清晰度选择，用更清晰的路径替代漫无目的的滑动。</p>
+      </div>
+      <div class="article-grid">
+        <article class="article-body">
+          <h3>一、先确定「今晚有多少时间」</h3>
+          <p>时间是最实际的筛选条件。九号影视网在内容整理时会把单集时长、总集数与完整片长标注清楚：通勤二十分钟，适合打开短剧单元；完整周末夜晚，则更适合一部一百分钟以上的电影。先看时长，再看题材，能显著减少选择困难。</p>
+          <h3>二、按题材标签缩小范围</h3>
+          <p>悬疑、剧情、自然、青春、动作是本季被收藏较多的方向。九号影视网的热播推荐支持题材即时过滤，点击「剧集」「电影」「纪录片」等标签，页面会立即给出对应内容，不必反复跳转。对于想系统补片的观众，纪录片与剧集的分层排列也更友好。</p>
+          <h3>三、关注更新节奏与口碑</h3>
+          <p>剧集的更新节奏直接影响追剧体验。我们建议优先选择已更新过半、评论稳定增长的作品，避免等待焦虑。榜单中的收藏数与播放完成度，能更真实地反映作品的可看性，而不是只看某一条短评。</p>
+          <h3>四、清晰度与播放环境</h3>
+          <p>移动端建议选择与网络状况匹配的清晰度，避免频繁缓冲；大屏观看时再切换高清，画面细节与声音层次会更明显。九号影视网的内容页会同时说明片源与语言版本，方便投屏前确认。</p>
+          <h3>五、把好内容沉淀成自己的片单</h3>
+          <p>遇到想看的作品，可以先收藏再安排时间，避免当场犹豫。收藏状态在本页可直接切换，左侧的互动按钮会同步变化，方便你回头整理属于自己的九号片单。</p>
+
+          <div class="actions-row">
+            <button class="act" id="likeBtn" aria-pressed="false">👍 有用 <span id="likeCount">326</span></button>
+            <button class="act" id="saveBtn" aria-pressed="false">☆ 收藏本篇</button>
+            <button class="act" id="copyBtn">🔗 复制链接</button>
+            <button class="act" id="shareBtn">📤 分享给朋友</button>
+          </div>
+        </article>
+        <aside class="article-body" style="background:linear-gradient(160deg,#eef3ff,#ffffff)">
+          <h3>九号影视网 · 选片清单</h3>
+          <ul class="aside-card" style="box-shadow:none;border:0;padding:0;background:transparent">
+            <li>想放松：优先轻喜剧短剧与合家欢电影</li>
+            <li>想烧脑：悬疑剧集，建议连续观看两集以上</li>
+            <li>想静下来：自然人文纪录片，画面舒缓</li>
+            <li>想陪家人：时长适中、语言版本清晰的剧情片</li>
+          </ul>
+          <p style="margin-top:1rem;font-size:.9rem;color:var(--muted)">清单会随季节与榜单更新调整，建议加入浏览收藏，下次打开继续。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于九号影视网的常见疑问</h2>
+        <p>整理观众最常提到的几类问题，点击问题即可展开查看说明。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">九号影视网的内容分类是怎样组织的？<span class="i">+</span></button>
+        <div class="faq-a"><p>以剧集、电影、纪录片、短剧四个大类为主，再按悬疑、剧情、自然、青春、动作等题材细分。分类页会展示时长、集数与清晰度信息，方便按观看场景选择。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何快速找到最近更新的剧集？<span class="i">+</span></button>
+        <div class="faq-a"><p>首页的「今日热播」与「影视榜单」都会优先展示近期更新作品，榜单区域还标注了更新集数与播放变化，适合追更时快速查看。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">收藏和点赞会保存在本地吗？<span class="i">+</span></button>
+        <div class="faq-a"><p>在本页点击收藏或点赞后，按钮会立即切换状态并给出数量变化，便于确认操作已生效。若刷新页面，状态可能回到初始值，建议同时记录在自己的片单里。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">短剧和剧集在观看上有什么不同？<span class="i">+</span></button>
+        <div class="faq-a"><p>短剧单集时长通常在十分钟上下，适合碎片时间；剧集单集更长，人物与线索铺陈更充分。九号影视网在卡片中标出集数与题材，便于你按时间安排选择。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">页面在手机上浏览体验如何？<span class="i">+</span></button>
+        <div class="faq-a"><p>页面采用响应式布局，手机端导航可折叠，图片按容器宽度自适应，筛选与折叠问答均可点击使用。移动端优先的设计让通勤途中也能顺畅浏览。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 CTA -->
+  <section id="subscribe" aria-labelledby="subTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="subTitle">每周好剧，准时送到你的收件箱</h2>
+          <p>订阅九号影视网每周精选，获取热播剧集速览、纪录片推荐与榜单变化提醒，不打扰、可随时退出。</p>
+        </div>
+        <form class="subscribe" id="subForm">
+          <label for="emailInput" class="sr-only">输入邮箱订阅每周精选</label>
+          <input id="emailInput" type="email" placeholder="你的邮箱地址" required>
+          <button type="submit" class="btn btn-primary">订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>九号影视网</h4>
+        <p>专注高清影视在线观看的内容平台，提供热门剧集、电影资源、纪录片与短剧推荐，让每一次打开都有明确目的地。</p>
+      </div>
+      <div>
+        <h4>内容频道</h4>
+        <ul>
+          <li><a href="#hot">热播推荐</a></li>
+          <li><a href="#rank">影视榜单</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门题材</h4>
+        <ul>
+          <li><a href="#hot">悬疑剧集</a></li>
+          <li><a href="#hot">剧情电影</a></li>
+          <li><a href="#hot">自然纪录片</a></li>
+          <li><a href="#hot">轻喜剧短剧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于平台</h4>
+        <ul>
+          <li><a href="#top">平台介绍</a></li>
+          <li><a href="#subscribe">订阅精选</a></li>
+          <li><a href="#guide">选片清单</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 九号影视网 · 高清影视在线观看与热门剧集电影资源推荐</span>
+      <span>内容整理 · 榜单每周更新</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 题材筛选 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#hotGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      var f = chip.dataset.filter;
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.dataset.type === f);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyTip.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var q = (searchInput.value || '').trim();
+    if(!q){
+      showToast('请输入剧名或电影名称');
+      return;
+    }
+    var hit = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(q.toLowerCase()) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) hit++;
+    });
+    emptyTip.style.display = hit ? 'none' : 'block';
+    emptyTip.textContent = hit ? '' : '未找到「' + q + '」相关内容，试试其他关键词。';
+    if(hit){
+      showToast('已为你筛选出 ' + hit + ' 个相关结果');
+      document.getElementById('hot').scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(!searchInput.value.trim()){
+      cards.forEach(function(c){ c.style.display = ''; });
+      emptyTip.style.display = 'none';
+    }
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10) + (liked ? 1 : -1);
+    likeCount.textContent = n;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '感谢你的认可，已点赞' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏本篇';
+    showToast(saved ? '已加入你的九号片单' : '已从片单移除');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，快去分享吧'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享吧');
+      }).catch(fallback);
+    }else{
+      fallback();
+    }
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'九号影视网 · 观影指南', text:'九号影视网的高清影视推荐与选片指南', url:window.location.href})
+        .then(function(){ showToast('分享面板已打开'); })
+        .catch(function(){ showToast('已取消分享'); });
+    }else{
+      showToast('可复制页面链接后分享给朋友');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 订阅 */
+  var subForm = document.getElementById('subForm');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('emailInput').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，每周精选将发送至 ' + email);
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "九号影视网",
+  "url": "https://www.jiuhaoyingshi.example",
+  "description": "九号影视网是专注高清影视在线观看的资源平台，提供热门剧集、院线电影、纪录片与短剧推荐。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.jiuhaoyingshi.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "九号影视网",
+    "slogan": "把好剧留在第九号片场"
+  }
+}
+</script>
+</body>
+</html>
